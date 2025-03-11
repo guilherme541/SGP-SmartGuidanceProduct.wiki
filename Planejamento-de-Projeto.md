@@ -5,7 +5,7 @@
 
 
 ## Historia 1
-
+### Prioridade: Alta
 * Como: Empresário de uma PME
 * Quero: Cadastrar minha empresa na plataforma
 * Para: Começar a utilizar a plataforma de consultoria
@@ -15,7 +15,7 @@
 
 
 ## Historia 2
-
+### Prioridade: Alta
 * Como: Empresário de uma PME
 * Quero: Visualizar um dashboard financeiro com dados em tempo real
 * Para: Ter conhecimento das finanças da minha empresa
@@ -25,7 +25,7 @@
 
 
 ## Historia 3
-
+### Prioridade: Alta
 * Como: Empresário de uma PME
 * Quero: Poder tirar dúvidas 24/7
 * Para: Resolver problemas ou dúvidas sobre o uso da plataforma
@@ -35,7 +35,7 @@
 
 
 ## Historia 4
-
+### Prioridade: Alta
 * Como: Empresário de uma PME
 * Quero: Receber alertas sobre a situação financeira da minha empresa
 * Para: Poder tomar decisões que impactam o futuro da minha empresa
@@ -45,7 +45,7 @@
 
 
 ## Historia 5
-
+### Prioridade: Alta
 * Como: Empresário de uma PME
 * Quero: Receber sugestão financeira baseada em IA
 * Para: Melhorar a saúde financeira e o crescimento do meu negócio
@@ -54,7 +54,7 @@
 * Então visualizo sugestões personalizadas baseadas na análise dos meus dados
 
 ## Historia 6
-
+### Prioridade: Alta
 * Como: Empresário de uma PME
 * Quero: Poder gerar relatórios personalizados
 * Para: ter uma melhor  apresentação de dados 
@@ -63,7 +63,7 @@
 * Então o sistema gera um relatório detalhado com os dados solicitados
 
 ## Historia 7
-
+### Prioridade: Alta
 * Como: Empresário
 * Quero: Fazer planejamento financeiro para minha empresa
 * Para: Estabelecer metas e acompanhar o crescimento do negócio
@@ -73,6 +73,7 @@
 
 
 ## Historia 8
+### Prioridade: Alta
 * Como: Empresário
 * Quero: Utilizar um dashboard interativo com visualizações personalizáveis
 * Para: Analisar dados financeiros de forma mais eficiente e intuitiva
@@ -81,7 +82,7 @@
 * Então a interface se adapta às minhas preferências de visualização
 
 ## Historia 9
-
+### Prioridade: Alta
 * Como: Empresário
 * Quero: Gerenciar o controle de gastos da minha empresa
 * Para: Identificar oportunidades de redução de custos e otimização
@@ -91,7 +92,7 @@
 
 
 ## Historia 10
-
+### Prioridade: Alta
 *  Como: Empresário
 *  Quero: Gerar relatórios personalizados sobre o desempenho financeiro
 *  Para: Apresentar informações relevantes em reuniões e tomadas de decisão
