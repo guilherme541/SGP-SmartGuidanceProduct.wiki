@@ -33,7 +33,7 @@
 * Quero: Receber alertas sobre a situação financeira da minha empresa
 * Para: Poder tomar decisões que impactam o futuro da minha empresa
 * Dado que configurei alertas financeiros na plataforma
-* Quando o saldo da conta cai abaixo do limite mínimo definido
+* Quando o valor do limite mínimo definido
 * Então recebo uma notificação imediata com sugestões de ações corretivas
 
 ## Historia 5 (RF05)
