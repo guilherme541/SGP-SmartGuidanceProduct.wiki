@@ -1,1 +1,0 @@
-Projeto SGP de Gestão de Projetos de Engenharia de Software.
