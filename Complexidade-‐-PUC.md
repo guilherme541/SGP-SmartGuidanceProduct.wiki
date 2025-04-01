@@ -28,4 +28,4 @@
 * Jornada: 8 horas por dia
 * Prazo de entrega: 37 dias
 
-* Custo total: (3 pessoas X R0,00) X 8 horas X 37 dias = R1.600,00
+* Custo total: (3 pessoas X 70,00) X 8 horas X 37 dias = 71.600,00
