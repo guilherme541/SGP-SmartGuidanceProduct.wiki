@@ -24,7 +24,7 @@
 * Esforço: 44 pontos X 20 horas = 880 horas
 * Prazo: 880 horas / (3 pessoas X 8 horas) = 36,67 dias úteis (aproximadamente 37 dias)
 
-* Salário equipe: R0,00 por hora por pessoa
+* Salário equipe: 70,00 por hora por pessoa
 * Jornada: 8 horas por dia
 * Prazo de entrega: 37 dias
 
