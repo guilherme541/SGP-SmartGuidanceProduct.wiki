@@ -19,7 +19,7 @@
 * A produtividade média da equipe: 20 horas por PUC
 * Equipe de 3 pessoas: Guilherme Gomes, Samir Costa, Pedro Algodoal
 * Jornada de 8 horas diárias
-* Valor por hora de trabalho: R0,00 por hora por pessoa
+* Valor por hora de trabalho: 70,00 por hora por pessoa
 
 * Esforço: 44 pontos X 20 horas = 880 horas
 * Prazo: 880 horas / (3 pessoas X 8 horas) = 36,67 dias úteis (aproximadamente 37 dias)
