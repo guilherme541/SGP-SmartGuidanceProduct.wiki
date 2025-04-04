@@ -1,5 +1,3 @@
-# Backlog de Produto
-
 ## Historia 1 (RF01)
 ### Prioridade: Alta
 * Como: Empresário de uma PME
