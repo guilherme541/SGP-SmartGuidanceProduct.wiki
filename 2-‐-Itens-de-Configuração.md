@@ -4,3 +4,6 @@
 3. Especificar as regras para organização dos IC's no repositório do projeto
 4. Especifique as regras para o controle de mudanças e de versionamento dos IC's.
 5. Envie o link do repositório do seu projeto (Git hub - WIKI)
+
+
+Slides Tópico 4
