@@ -1,5 +1,7 @@
 # Backlog de Produto
 
+***
+
 ## Historia 1 (RF01)
 ### Prioridade: Alta
 * Como: Empresário de uma PME
@@ -8,6 +10,8 @@
 * Dado que sou um novo usuário acessando a plataforma pela primeira vez
 * Quando preencho todos os campos obrigatórios do formulário de cadastro
 * Então recebo uma confirmação de cadastro realizado com sucesso
+
+***
 
 ## Historia 2 (RF02)
 ### Prioridade: Alta
@@ -18,6 +22,7 @@
 * Quando acesso a seção de análise financeira
 * Então visualizo indicadores de saúde financeira e análises detalhadas
 
+***
 ## Historia 3 (RF03)
 ### Prioridade: Média
 * Como: Empresário de uma PME
