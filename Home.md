@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/f8a16d0b-84ba-4b09-a5cc-bbd2a82d64f1)
+
 # Projeto
 SGP (Smart Guidance Product), é uma plataforma de consultoria de gestão financeira baseada em inteligência artificial voltada para pequenas e médias empresas (PMEs).
 
