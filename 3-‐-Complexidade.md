@@ -1,4 +1,4 @@
-# Estimativa baseada em Pontos de UC 
+# Estimativa baseada em Pontos de UC:
 
 | UC | Tipo de interação | Regras de negócio | Entidades | Tipo de manipulação | Total PNAS | PA | DA | PUC |
 |---|---|---|---|---|---|---|---|---|
