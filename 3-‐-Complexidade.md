@@ -13,7 +13,7 @@
 | UC-09: Gerar relatórios personalizados | 3 | 3 | 3 | 2 | 11 | 11 | 18 | 5,5 |
 | Total | 27 | 23 | 24 | 14 | 88 | 88 | 18 | 44 |
 
-###  Estimativa de esforço, prazo e custo:
+#  Estimativa de esforço, prazo e custo:
 
 * Pontos por UC: 44
 * A produtividade média da equipe: 20 horas por PUC
