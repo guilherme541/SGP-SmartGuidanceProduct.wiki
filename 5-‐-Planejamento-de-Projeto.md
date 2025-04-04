@@ -1,7 +1,5 @@
 # Backlog de Produto
 
-***
-
 ## Historia 1 (RF01)
 ### Prioridade: Alta
 * Como: Empresário de uma PME
@@ -23,6 +21,7 @@
 * Então visualizo indicadores de saúde financeira e análises detalhadas
 
 ***
+
 ## Historia 3 (RF03)
 ### Prioridade: Média
 * Como: Empresário de uma PME
@@ -31,6 +30,8 @@
 * Dado que estou usando a plataforma e surgiu uma dúvida
 * Quando acesso o chatbot e faço uma pergunta específica
 * Então recebo uma resposta clara e relevante para minha dúvida
+
+***
 
 ## Historia 4 (RF04)
 ### Prioridade: Alta
@@ -41,6 +42,8 @@
 * Quando o valor do limite mínimo definido
 * Então recebo uma notificação imediata com sugestões de ações corretivas
 
+***
+
 ## Historia 5 (RF05)
 ### Prioridade: Alta
 * Como: Empresário de uma PME
@@ -49,6 +52,8 @@
 * Dado que a plataforma tem pelo menos um mês de dados financeiros da minha empresa
 * Quando acesso a seção de recomendações
 * Então visualizo sugestões personalizadas baseadas na análise dos meus dados
+
+***
 
 ## Historia 6 (RF06)
 ### Prioridade: Alta
@@ -59,6 +64,8 @@
 * Quando acesso a seção de planejamento financeiro
 * Então consigo definir metas e objetivos financeiros para diferentes períodos
 
+***
+
 ## Historia 7 (RF07)
 ### Prioridade: Média
 * Como: Empresário de uma PME
@@ -68,6 +75,8 @@
 * Quando personalizo os widgets do meu dashboard
 * Então a interface se adapta às minhas preferências de visualização
 
+***
+
 ## Historia 8 (RF08)
 ### Prioridade: Alta
 * Como: Empresário de uma PME
@@ -76,6 +85,8 @@
 * Dado que tenho dados financeiros sincronizados
 * Quando acesso a seção de controle de gastos
 * Então visualizo a categorização detalhada das despesas empresariais
+
+***
 
 ## Historia 9 (RF09)
 ### Prioridade: Média
