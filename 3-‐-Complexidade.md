@@ -3,14 +3,11 @@
 | UC | Tipo de interação | Regras de negócio | Entidades | Tipo de manipulação | Total PNAS | PA | DA | PUC |
 |---|---|---|---|---|---|---|---|---|
 | UC-01: Cadastrar Empresa | 3 | 3 | 3 | 2 | 11 | 11 | 18 | 5,5 |
-| UC-02: Realizar Login | 3 | 1 | 1 | 1 | 6 | 6 | 18 | 3 |
 | UC-03: Analisar dados financeiros | 3 | 2 | 3 | 1 | 9 | 9 | 18 | 4,5 |
-| UC-04: Tirar dúvidas via chatbot | 3 | 2 | 2 | 1 | 8 | 8 | 18 | 4 |
 | UC-05: Receber alertas financeiros | 3 | 3 | 3 | 1 | 10 | 10 | 18 | 5 |
 | UC-06: Receber sugestões financeiras | 3 | 3 | 3 | 1 | 10 | 10 | 18 | 5 |
 | UC-07: Realizar planejamento estratégico | 3 | 3 | 3 | 2 | 11 | 11 | 18 | 5,5 |
 | UC-08: Gerenciar controle de gastos | 3 | 3 | 3 | 3 | 12 | 12 | 18 | 6 |
-| UC-09: Gerar relatórios personalizados | 3 | 3 | 3 | 2 | 11 | 11 | 18 | 5,5 |
 | Total | 27 | 23 | 24 | 14 | 88 | 88 | 18 | 44 |
 
 #  Estimativa de esforço, prazo e custo:
