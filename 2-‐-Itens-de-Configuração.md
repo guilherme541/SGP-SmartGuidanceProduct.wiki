@@ -1,9 +1,9 @@
 # Itens de Configuração
 
-## IC01 - Canvas
+## IC01 - Bussiness Model Canvas
 
 **Objetivo:**  
-Apresentar uma visão abrangente do modelo de negócios do aplicativo, contemplando os principais elementos estratégicos, tais como proposta de valor, segmentos de clientes, canais de distribuição, fontes de receita e estrutura de custos.
+Apresentar uma visão abrangente do modelo de negócios do aplicativo, contemplando os principais elementos estratégicos, tais como proposta de valor, segmentos de clientes, premissas e riscos do projeto.
 
 **Descrição:**  
 Desenvolvimento e validação do Business Model Canvas em conjunto com os stakeholders, visando o alinhamento das expectativas e dos objetivos de negócio ao escopo do projeto.
