@@ -1,6 +1,6 @@
 # Itens de Configuração
 
-## Caso de Uso: IC01 - Canvas
+## IC01 - Canvas
 
 **Objetivo:**  
 Apresentar uma visão abrangente do modelo de negócios do aplicativo, contemplando os principais elementos estratégicos, tais como proposta de valor, segmentos de clientes, canais de distribuição, fontes de receita e estrutura de custos.
@@ -10,7 +10,7 @@ Desenvolvimento e validação do Business Model Canvas em conjunto com os stakeh
 
 ---
 
-## Caso de Uso: IC02 - Diagrama de Casos de Uso
+## IC02 - Diagrama de Casos de Uso
 
 **Objetivo:**  
 Representar de forma clara e estruturada as interações entre os usuários do sistema e suas respectivas funcionalidades, com o intuito de facilitar o entendimento dos requisitos funcionais e apoiar o desenvolvimento, a validação e os testes do sistema.
@@ -20,7 +20,7 @@ Elaboração do Diagrama de Casos de Uso conforme os requisitos definidos, desta
 
 ---
 
-## Caso de Uso: IC03 - Modelo To-Be
+## IC03 - Modelo To-Be
 
 **Objetivo:**  
 Representar o modelo de processos futuros (To-Be) do sistema SGP, descrevendo como as atividades e interações ocorrerão após a implementação do sistema, com foco na automação, eficiência e suporte à tomada de decisões financeiras em PMEs.
@@ -30,7 +30,7 @@ Este caso de uso consiste na modelagem dos processos esperados após a implanta�
 
 ---
 
-## Caso de Uso: IC04 - Documentação das Regras de Negócio
+## IC04 - Documentação das Regras de Negócio
 
 **Objetivo:**  
 Identificar, descrever e registrar todas as regras de negócio que regem o funcionamento do sistema SGP, garantindo conformidade com os objetivos organizacionais e suporte à lógica do sistema.
