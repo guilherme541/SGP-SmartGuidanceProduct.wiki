@@ -1,35 +1,56 @@
 # Itens de Configuração
 
-## IC01 - Canvas
-* Autor: Gerente de Projeto
-* Objetivo: Apresentar uma visão abrangente do modelo de negócios do aplicativo, contemplando os principais elementos estratégicos, tais como proposta de valor, segmentos de clientes, canais de distribuição, fontes de receita e estrutura de custos.
-* Descrição das Alterações: Desenvolvimento e validação do Business Model Canvas em conjunto com os stakeholders, visando o alinhamento das expectativas e dos objetivos de negócio ao escopo do projeto.
-* Responsável pela revisão: Tech Lead
+## Caso de Uso: IC01 - Canvas
 
-## IC02 - Diagrame de Casos de Uso
-* Autor: Gerente de Projeto
-* Objetivo: Integrar APIs de instituições financeiras para permitir que os usuários tenham todas as informações bancárias diretamente atreladas em tempo real à plataforma
-* Descrição das alterações: Desenvolvimento e integração de APIs bancárias para possibilitar que a plataforma consuma os dados do cliente como extrato, incluindo as receitas e todos os seus gastos (para quem pagou e qual finalidade). Isso ampliará a utilidade do aplicativo, resultando em um menor esforço por parte do usuário, uma vez que ele não precisará cadastrar essas informações manualmente na plataforma.
-* Responsável pela revisão: Tech Lead
+**Autor:** Gerente de Projeto  
+**Objetivo:**  
+Apresentar uma visão abrangente do modelo de negócios do aplicativo, contemplando os principais elementos estratégicos, tais como proposta de valor, segmentos de clientes, canais de distribuição, fontes de receita e estrutura de custos.
 
-## IC03 - Modelo To-Be
-* Autor: Gerente de Projeto
-* Objetivo: Permitir que os usuários visualizem de forma clara e interativa seus dados financeiros consolidados dentro da plataforma.
-* Descrição das alterações: Implementação de um painel central que apresenta gráficos, indicadores e relatórios com base nos dados bancários e de consumo dos usuários. O dashboard permitirá filtros por período, categorias de gastos e metas financeiras, oferecendo uma experiência personalizada e facilitando a análise da situação financeira.
-* Responsável pela revisão: Tech Lead
+**Descrição das Alterações:**  
+Desenvolvimento e validação do Business Model Canvas em conjunto com os stakeholders, visando o alinhamento das expectativas e dos objetivos de negócio ao escopo do projeto.
 
-## IC04 - Documentação das Regras de Negócio 
-* Autor: Gerente de Projeto
-* Objetivo: Habilitar o registro de novos usuários na plataforma, garantindo a segurança e integridade das informações inseridas.
-* Descrição das alterações: Desenvolvimento do fluxo de cadastro com autenticação por e-mail e senha, validação de dados obrigatórios (como CPF/CNPJ, e-mail e número de telefone) e aceite dos termos de uso e política de privacidade. O processo garante o controle de acesso à plataforma e possibilita a personalização da experiência para cada usuário.
-* Responsável pela revisão: Product Owner
+---
 
-## IC05 - Documentação dos Requisitos Não Funcionais
-* Autor: Gerente de Projeto
-* Objetivo: Validar automaticamente os dados cadastrais das empresas que utilizam a plataforma, assegurando conformidade e autenticidade.
-* Descrição das alterações: Integração com serviços de validação de CNPJ, como Receita Federal e Serpro, para conferência de situação cadastral, razão social, endereço e atividades econômicas. Esta funcionalidade aumenta a confiabilidade da plataforma e reduz a entrada de dados inválidos ou fraudulentos.
-* Responsável pela revisão: Tech Lead
+## Caso de Uso: IC02 - Diagrama de Casos de Uso
 
+**Autor:** Gerente de Projeto  
+**Objetivo:**  
+Representar de forma clara e estruturada as interações entre os usuários do sistema e suas respectivas funcionalidades, com o intuito de facilitar o entendimento dos requisitos funcionais e apoiar o desenvolvimento, a validação e os testes do sistema.
+
+**Descrição:**  
+Elaboração do Diagrama de Casos de Uso conforme os requisitos definidos, destacando os principais atores do sistema e suas ações. O material foi validado pela equipe de desenvolvimento, garantindo aderência ao escopo funcional e consistência com os demais artefatos de análise.
+
+---
+
+## Caso de Uso: IC03 - Modelo To-Be
+
+**Objetivo:**  
+Representar o modelo de processos futuros (To-Be) do sistema SGP, descrevendo como as atividades e interações ocorrerão após a implementação do sistema, com foco na automação, eficiência e suporte à tomada de decisões financeiras em PMEs.
+
+**Descrição:**  
+Este caso de uso consiste na modelagem dos processos esperados após a implantação do SGP. Através da representação do fluxo otimizado, o Modelo To-Be evidenciará as melhorias em relação ao estado atual (As-Is), como a redução de tarefas manuais, integração entre módulos e geração automática de relatórios e recomendações financeiras. Essa modelagem servirá como base para o desenvolvimento funcional do sistema e permitirá o alinhamento com os objetivos de negócio do projeto.
+
+---
+
+## Caso de Uso: IC04 - Documentação das Regras de Negócio
+
+**Objetivo:**  
+Identificar, descrever e registrar todas as regras de negócio que regem o funcionamento do sistema SGP, garantindo conformidade com os objetivos organizacionais e suporte à lógica do sistema.
+
+**Descrição:**  
+Este caso de uso tem como finalidade formalizar as regras de negócio que impactam o comportamento do SGP. Isso inclui diretrizes sobre análises financeiras, geração de alertas, critérios de avaliação de desempenho financeiro e políticas de acesso à informação. A documentação clara das regras de negócio assegura consistência na implementação, facilita a manutenção do sistema e garante que todas as funcionalidades estejam alinhadas às expectativas e restrições dos usuários e do negócio.
+
+---
+
+## Caso de Uso: IC05 - Documentação dos Requisitos Não Funcionais
+
+**Objetivo:**  
+Especificar os requisitos não funcionais do sistema SGP, estabelecendo critérios de qualidade relacionados a desempenho, segurança, usabilidade, escalabilidade e confiabilidade.
+
+**Descrição:**  
+Este caso de uso tem como foco a elaboração de uma documentação técnica que descreva os requisitos não funcionais do sistema, que são essenciais para garantir a robustez e eficiência da solução. A documentação incluirá aspectos como tempo de resposta, disponibilidade, compatibilidade com dispositivos, requisitos de segurança da informação e critérios de manutenção. Esses requisitos complementam os funcionais e são fundamentais para atender às expectativas dos usuários e assegurar a viabilidade técnica do projeto.
+
+---
 
 # Regras para Controle de Mudanças e Versionamento dos Itens de Configuração (ICs)
 
