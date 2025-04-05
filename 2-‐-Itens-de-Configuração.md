@@ -23,12 +23,11 @@ Slides Tópico 4
 | Ambientes (dev, hom, prod)             | Infraestrutura / DevOps    | Configurar ambientes para cada etapa do desenvolvimento                               | Documento de Ambientes / Configuração     | Revisor: Equipe de Infraestrutura                             |
 
 
-## 1 - Estrutura Técnica do Sistema
-* Autor: Equipe de Desenvolvimento
-* Objetivo: Definir a base estrutural do sistema, garantindo que ele seja fácil de manter, evoluir e integrar com outras soluções.
-* Descrição das Alterações:
-Implementação de uma organização modular do sistema, com separação entre as partes responsáveis por processamento de dados, visualização na tela e comunicação entre componentes.
-* Responsável pela Revisão: Desenvolvedor Sênior
+## 1 - Modelo MVC para Aplicação Móvel
+* Autor: Equipe de Desenvolvedores
+* Objetivo: Estabelecer a estrutura de organização do código-fonte para o aplicativo móvel destinado à organização de grupos de ciclistas, utilizando o padrão MVC (Model-View-Controller) para separar a lógica de negócio, a apresentação e o controle da aplicação.
+* Descrição das alterações: Adoção do modelo MVC na codificação do aplicativo móvel, proporcionando uma melhor organização do código e facilitando futuras atualizações e manutenções. O modelo MVC ajudará a separar as preocupações relacionadas ao gerenciamento de grupos de ciclistas, à interface do usuário e à manipulação de dados, tornando o aplicativo mais escalável e fácil de entender.
+* Responsável pela revisão: Tech Lead
 
 ## 2 - Integração com APIs de instituições financeiras
 * Autor: Equipe de Desenvolvedores
