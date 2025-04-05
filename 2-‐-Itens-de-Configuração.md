@@ -2,18 +2,16 @@
 
 ## Caso de Uso: IC01 - Canvas
 
-**Autor:** Gerente de Projeto  
 **Objetivo:**  
 Apresentar uma visão abrangente do modelo de negócios do aplicativo, contemplando os principais elementos estratégicos, tais como proposta de valor, segmentos de clientes, canais de distribuição, fontes de receita e estrutura de custos.
 
-**Descrição das Alterações:**  
+**Descrição:**  
 Desenvolvimento e validação do Business Model Canvas em conjunto com os stakeholders, visando o alinhamento das expectativas e dos objetivos de negócio ao escopo do projeto.
 
 ---
 
 ## Caso de Uso: IC02 - Diagrama de Casos de Uso
 
-**Autor:** Gerente de Projeto  
 **Objetivo:**  
 Representar de forma clara e estruturada as interações entre os usuários do sistema e suas respectivas funcionalidades, com o intuito de facilitar o entendimento dos requisitos funcionais e apoiar o desenvolvimento, a validação e os testes do sistema.
 
