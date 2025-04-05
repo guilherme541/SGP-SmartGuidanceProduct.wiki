@@ -86,4 +86,16 @@ A Análise de Custos baseada em Pontos por Casos de Uso (PUC) considera o tamanh
 # Regras para Controle de Mudanças e Versionamento dos Itens de Configuração (ICs)
 
 ## Controle de Mudanças
-Realização de Commits pela plataforma GitHub, mantendo as versões antigas armazenadas com o objetivo de controlar as alterações na IC ao longo do tempo. 
+
+As alterações nos Itens de Configuração (ICs) deverão ser realizadas por meio de *commits* na plataforma GitHub, garantindo o registro histórico das versões anteriores. 
+
+Cada *commit* deve conter uma mensagem clara e objetiva, descrevendo a modificação realizada. Recomenda-se o uso de um padrão para as mensagens, como:
+
+
+**Exemplos:**
+- `doc: atualização da descrição do IC03 - Modelo To-Be`
+- `fix: correção na estrutura do Diagrama de Casos de Uso`
+- `feat: inclusão do IC08 - Análise de Custos (PUC)`
+
+Dessa forma, o versionamento dos ICs será mantido de forma organizada e rastreável ao longo do desenvolvimento do projeto.
+
