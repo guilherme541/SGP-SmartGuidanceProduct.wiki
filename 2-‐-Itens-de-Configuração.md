@@ -40,7 +40,7 @@ Este caso de uso tem como finalidade formalizar as regras de negócio que impact
 
 ---
 
-## Caso de Uso: IC05 - Documentação dos Requisitos Não Funcionais
+## IC05 - Documentação dos Requisitos Não Funcionais
 
 **Objetivo:**  
 Especificar os requisitos não funcionais do sistema SGP, estabelecendo critérios de qualidade relacionados a desempenho, segurança, usabilidade, escalabilidade e confiabilidade.
@@ -50,7 +50,7 @@ Este caso de uso tem como foco a elaboração de uma documentação técnica que
 
 ---
 
-## Caso de Uso: IC06 - Backlog
+## IC06 - Backlog
 
 **Autor:** Gerente de Projeto  
 **Objetivo:**  
@@ -61,7 +61,7 @@ O Backlog contém todas as demandas identificadas para o projeto, descritas em f
 
 ---
 
-## Caso de Uso: IC07 - Quadro Kanban
+## IC07 - Quadro Kanban
 
 **Autor:** Equipe de Desenvolvimento  
 **Objetivo:**  
@@ -72,7 +72,7 @@ O Quadro Kanban é utilizado para representar visualmente as etapas do processo 
 
 ---
 
-## Caso de Uso: IC08 - Análise de Custos PUC
+## IC08 - Análise de Custos PUC
 
 **Autor:** Gerente de Projeto  
 **Objetivo:**  
