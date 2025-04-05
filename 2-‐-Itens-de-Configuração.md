@@ -23,13 +23,8 @@ Slides Tópico 4
 | Ambientes (dev, hom, prod)             | Infraestrutura / DevOps    | Configurar ambientes para cada etapa do desenvolvimento                               | Documento de Ambientes / Configuração     | Revisor: Equipe de Infraestrutura                             |
 
 
-1. Arquitetura Orientada a Serviços (SOA) para o Aplicativo
-Autor: Equipe de Desenvolvimento
-Objetivo: Estabelecer a estrutura baseada na Arquitetura Orientada a Serviços (SOA) para garantir escalabilidade, modularidade e facilidade de integração com outros sistemas.
-Descrição das Alterações: Implementação de serviços independentes para análise comportamental com IA, gestão de calendário e sistema de notificação.
-Responsável pela Revisão: Tech Lead
-2. Integração com APIs de Notificação
-Autor: Equipe de Desenvolvimento
-Objetivo: Implementar notificações push no aplicativo para manter os usuários informados sobre eventos importantes.
-Descrição das Alterações: Desenvolvimento de integração com serviços de notificação como Firebase Cloud Messaging (FCM) para envio de notificações push. Isso permitirá que os usuários recebam alertas sobre atualizações, lembretes e eventos importantes diretamente em seus dispositivos.
-Responsável pela Revisão: Tech Lead
+## 1 - Estrutura Técnica do Sistema
+
+## 2 - Documento de Requisitos Técnicos
+
+## 3 - Protótipo Funcional (Versão Inicial do Sistema)
