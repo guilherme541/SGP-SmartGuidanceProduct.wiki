@@ -24,6 +24,11 @@ Slides Tópico 4
 
 
 ## 1 - Estrutura Técnica do Sistema
+* Autor: Equipe de Desenvolvimento
+* Objetivo: Definir a base estrutural do sistema, garantindo que ele seja fácil de manter, evoluir e integrar com outras soluções.
+* Descrição das Alterações:
+Implementação de uma organização modular do sistema, com separação entre as partes responsáveis por processamento de dados, visualização na tela e comunicação entre componentes.
+* Responsável pela Revisão: Desenvolvedor Sênior
 
 ## 2 - Documento de Requisitos Técnicos
 
