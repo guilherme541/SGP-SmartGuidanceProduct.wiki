@@ -36,3 +36,13 @@ Slides Tópico 4
 * Responsável pela revisão: Tech Lead
 
 ## 3 - Protótipo Funcional (Versão Inicial do Sistema)
+
+
+
+### CU
+
+
+- Dashboard para visualização dos dados na plataforma
+- Cadastro na plataforma
+- Validação da documentação da empresa 
+- Configurações dos alertas recebidos pelos usuários
