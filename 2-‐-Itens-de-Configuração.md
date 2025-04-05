@@ -30,6 +30,10 @@ Slides Tópico 4
 Implementação de uma organização modular do sistema, com separação entre as partes responsáveis por processamento de dados, visualização na tela e comunicação entre componentes.
 * Responsável pela Revisão: Desenvolvedor Sênior
 
-## 2 - Documento de Requisitos Técnicos
+## 2 - Integração com APIs de instituições financeiras
+* Autor: Equipe de Desenvolvedores
+* Objetivo: Integrar APIs de instituições financeiras para permitir que os usuários tenham todas as informações bancárias diretamente atreladas em tempo real à plataforma
+* Descrição das alterações: Desenvolvimento e integração de APIs bancárias para possibilitar que a plataforma consuma os dados do cliente como extrato, incluindo as receitas e todos os seus gastos (para quem pagou e qual finalidade). Isso ampliará a utilidade do aplicativo, resultando em um menor esforço por parte do usuário, uma vez que ele não precisará cadastrar essas informações manualmente na plataforma.
+* Responsável pela revisão: Tech Lead
 
 ## 3 - Protótipo Funcional (Versão Inicial do Sistema)
