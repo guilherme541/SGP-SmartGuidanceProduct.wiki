@@ -85,4 +85,6 @@
 - **Capacidade diária da equipe**: 3 pessoas × 8h = 24h/dia
 - **Dias de trabalho necessários**: 1.080h ÷ 24h/dia = 45 dias
 - **Custo total estimado**: 1.080h × R$ 70,00 = R$ 75.600,00
+- **Buffer para riscos: 45 dias × 0,20 = 9 dias
+- **Prazo total com riscos: 45 + 9 = 54 dias
 
