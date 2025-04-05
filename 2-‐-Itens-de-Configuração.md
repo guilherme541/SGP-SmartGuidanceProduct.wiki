@@ -37,6 +37,7 @@
 * Responsável pela revisão: Product Owner
 
 # Regras para Controle de Mudanças e Versionamento dos Itens de Configuração (ICs)
+
 ## Controle de Mudanças
 Toda alteração em um IC existente deve iniciar com a criação de uma Issue no GitHub.
 
@@ -45,3 +46,18 @@ A Issue deve conter:
 * Justificativa;
 * Impacto esperado;
 * Arquivos e módulos afetados.
+
+## Branches para ICs
+Cada mudança relacionada a um IC deve ser feita em uma branch específica com o seguinte padrão de nomenclatura:
+* [icXX-descricao-resumida]
+
+## Pull Requests
+As alterações devem ser submetidas por meio de um Pull Request para a branch principal (main ou dev).
+O Pull Request deve:
+
+* Referenciar a Issue relacionada;
+* Incluir detalhes técnicos da modificação;
+* Listar os arquivos e ICs impactados;
+* Ser revisado por pelo menos:
+  - 1 revisor técnico (desenvolvedor ou arquiteto);
+  - 1 revisor funcional (analista de requisitos ou PO).
