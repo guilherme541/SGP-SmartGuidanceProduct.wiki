@@ -50,6 +50,39 @@ Este caso de uso tem como foco a elaboração de uma documentação técnica que
 
 ---
 
+## Caso de Uso: IC06 - Backlog
+
+**Autor:** Gerente de Projeto  
+**Objetivo:**  
+Registrar e organizar as funcionalidades, melhorias e correções previstas para o sistema SGP, priorizando de acordo com o valor para o usuário e a complexidade de implementação.
+
+**Descrição:**  
+O Backlog contém todas as demandas identificadas para o projeto, descritas em forma de histórias de usuário ou tarefas técnicas. Cada item é detalhado com critérios de aceitação, esforço estimado e prioridade. Esse artefato é dinâmico e evolui ao longo do desenvolvimento, sendo atualizado conforme surgem novas necessidades ou mudanças de escopo. Ele é essencial para o planejamento ágil e para garantir a entrega de valor contínuo ao cliente.
+
+---
+
+## Caso de Uso: IC07 - Quadro Kanban
+
+**Autor:** Equipe de Desenvolvimento  
+**Objetivo:**  
+Visualizar e gerenciar o fluxo de trabalho do projeto em tempo real, promovendo transparência, colaboração e acompanhamento contínuo do progresso das atividades.
+
+**Descrição:**  
+O Quadro Kanban é utilizado para representar visualmente as etapas do processo de desenvolvimento, como "A Fazer", "Em Progresso" e "Concluído". As tarefas do backlog são movimentadas entre as colunas à medida que avançam no fluxo. Esse artefato permite à equipe identificar gargalos, monitorar prazos e manter um ritmo de entrega constante, alinhado às práticas de desenvolvimento ágil.
+
+---
+
+## Caso de Uso: IC08 - Análise de Custos PUC
+
+**Autor:** Gerente de Projeto  
+**Objetivo:**  
+Estimar o custo e o esforço necessário para o desenvolvimento do sistema SGP, utilizando a técnica de Pontos por Casos de Uso (PUC), com o intuito de garantir o planejamento orçamentário, a viabilidade econômica e apoiar processos de financiamento e tomada de decisão.
+
+**Descrição:**  
+A Análise de Custos baseada em Pontos por Casos de Uso (PUC) considera o tamanho funcional do sistema a partir da forma como os usuários interagem com ele, a complexidade das funcionalidades requeridas e a quantidade de passos envolvidos na execução de cada tarefa. A técnica avalia cada caso de uso do sistema atribuindo uma pontuação proporcional à sua complexidade (simples, média ou complexa), e a partir dessa pontuação, estima-se o esforço em horas/homem necessário para sua implementação. Posteriormente, essa estimativa é convertida em valor monetário, considerando os perfis profissionais envolvidos e seus respectivos custos. Esta abordagem possibilita uma estimativa realista de custos e prazos, essencial para a gestão do projeto.
+
+---
+
 # Regras para Controle de Mudanças e Versionamento dos Itens de Configuração (ICs)
 
 ## Controle de Mudanças
