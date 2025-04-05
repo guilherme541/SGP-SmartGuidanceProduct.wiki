@@ -23,10 +23,10 @@ Slides Tópico 4
 | Ambientes (dev, hom, prod)             | Infraestrutura / DevOps    | Configurar ambientes para cada etapa do desenvolvimento                               | Documento de Ambientes / Configuração     | Revisor: Equipe de Infraestrutura                             |
 
 
-## 1 - Modelo MVC para Aplicação Móvel
+## 1 - Modelo de arquitetura Hexagonal para Aplicação
 * Autor: Equipe de Desenvolvedores
-* Objetivo: Estabelecer a estrutura de organização do código-fonte para o aplicativo móvel destinado à organização de grupos de ciclistas, utilizando o padrão MVC (Model-View-Controller) para separar a lógica de negócio, a apresentação e o controle da aplicação.
-* Descrição das alterações: Adoção do modelo MVC na codificação do aplicativo móvel, proporcionando uma melhor organização do código e facilitando futuras atualizações e manutenções. O modelo MVC ajudará a separar as preocupações relacionadas ao gerenciamento de grupos de ciclistas, à interface do usuário e à manipulação de dados, tornando o aplicativo mais escalável e fácil de entender.
+* Objetivo: Estabelecer a estrutura de organização do código-fonte para a plataforma, utilizando o padrão Hexagonal (Ports and Adapters) para separar a lógica de negócio, a apresentação e o controle da aplicação.
+* Descrição das alterações: Adoção do modelo Hexagonal na codificação da aplicação, proporcionando uma melhor organização do código e facilitando futuras atualizações e manutenções. O modelo Hexagonal ajudará a separar as preocupações relacionadas ao gerenciamento de informações financeiras, à interface do usuário e à manipulação de dados, tornando o aplicativo mais escalável e fácil de entender.
 * Responsável pela revisão: Tech Lead
 
 ## 2 - Integração com APIs de instituições financeiras
